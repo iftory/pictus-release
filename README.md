@@ -1,6 +1,6 @@
 # Pictus
 
-Pictus는 Windows와 Android 태블릿에서 쓰는 그림 그리기 앱입니다.
+Pictus는 Windows, Android 태블릿, iPad에서 쓰는 그림 그리기 앱입니다.
 이 저장소는 설치 파일을 내려받는 곳입니다. 버전마다 [Releases](https://github.com/iftory/pictus-release/releases)에 올라옵니다.
 
 ## 내려받기
@@ -9,6 +9,7 @@ Pictus는 Windows와 Android 태블릿에서 쓰는 그림 그리기 앱입니�
 |---|---|---|
 | Android 태블릿 · 휴대폰 | `Pictus.apk` | [최신 버전 받기](https://github.com/iftory/pictus-release/releases/latest/download/Pictus.apk) |
 | Windows 10 · 11 | `Pictus-Setup.exe` | [최신 버전 받기](https://github.com/iftory/pictus-release/releases/latest/download/Pictus-Setup.exe) |
+| iPad (iPadOS 15 이상) | `Pictus.ipa` | [최신 버전 받기](https://github.com/iftory/pictus-release/releases/latest/download/Pictus.ipa) (컴퓨터에서 받아 설치) |
 
 위 링크는 항상 가장 최근 버전을 받습니다. 이전 버전은 [Releases](https://github.com/iftory/pictus-release/releases)에서 고를 수 있습니다.
 
@@ -26,12 +27,24 @@ Pictus는 Windows와 Android 태블릿에서 쓰는 그림 그리기 앱입니�
 2. 서명되지 않은 프로그램이라 "Windows의 PC 보호" 창이 나올 수 있습니다. **추가 정보 → 실행**을 누르세요.
 3. 설치가 끝나면 시작 메뉴에서 Pictus를 실행합니다.
 
+### iPad
+
+App Store 앱이 아니고 서명되지 않은 파일이라, 컴퓨터에서 설치 도구를 써서 자기 Apple ID로 서명해 설치합니다.
+
+1. 컴퓨터(Windows · Mac)에 [Sideloadly](https://sideloadly.io)를 설치하고, iPad를 케이블로 연결합니다.
+2. 위의 `Pictus.ipa`를 내려받아 Sideloadly에 끌어다 놓고, Apple ID를 넣은 뒤 **Start**를 누릅니다.
+3. iPad의 **설정 → 일반 → VPN 및 기기 관리**에서 자기 Apple ID를 신뢰합니다. iPadOS 16 이상은 **설정 → 개인정보 보호 및 보안 → 개발자 모드**도 켜야 합니다.
+4. 무료 Apple ID로 설치한 앱은 7일 뒤 열리지 않으니, 그 전에 같은 방법으로 다시 설치하세요. 그림은 남아 있습니다.
+
+- iPad에서 저장한 그림은 **'파일' 앱 → 나의 iPad → Pictus** 폴더에 있습니다.
+
 ## 업데이트
 
 새 버전이 나오면 앱을 켤 때 **"새 버전이 있습니다"** 창이 뜹니다. **업데이트**를 누르면 새 설치 파일을 내려받으니, 받은 파일을 열어 설치하세요. 지금 쓰는 앱 위에 그대로 설치되고, 그림과 설정은 남아 있습니다.
 
 - 직접 확인하려면 앱의 **파일 → 업데이트 확인**을 누르세요.
 - 알림에서 **이 버전 건너뛰기**를 고르면, 그보다 더 새 버전이 나올 때까지 다시 묻지 않습니다.
+- iPad는 앱 안에서 설치할 수 없으므로, 컴퓨터에서 새 `Pictus.ipa`를 받아 처음과 같은 방법으로 다시 설치하세요.
 
 ## 주요 기능
 
@@ -43,7 +56,7 @@ Pictus는 Windows와 Android 태블릿에서 쓰는 그림 그리기 앱입니�
 - 조정 레이어: 색조 · 채도 · 밝기 보정, **그라데이션 맵** (밝기에 따라 색 입히기, 프리셋 7종)
 - 선택 영역, 자유 변형, 원근 · 메쉬 변형, 픽셀 유동화, 색 보정과 필터
 - 손떨림 보정, 대칭, 투시 · 곡선 자, 가이드선과 그리드
-- **타임랩스**: 그리는 과정을 녹화해 WebM 동영상으로 내보냅니다
+- **타임랩스**: 그리는 과정을 녹화해 WebM 동영상으로 내보냅니다 (WebM을 만들 수 없는 기기에서는 MP4)
 - **그리던 그림 그대로 열기**: 앱을 껐다 켜면 마지막에 열려 있던 그림이 레이어까지 그대로 열립니다 (저장하지 않은 그림도 남습니다)
 - 태블릿: 두 손가락으로 화면 이동 · 확대, 두 손가락 탭으로 실행 취소, 세 손가락 탭으로 다시 실행, 상단의 브러시 크기 · 불투명도 슬라이더, 양쪽 패널 접기
 - 인터넷 연결 없이 동작합니다 (업데이트 확인만 인터넷을 씁니다)
