@@ -9,11 +9,11 @@ Pictus는 Windows, Android 태블릿, iPad에서 쓰는 그림 그리기 앱입�
 |---|---|---|
 | Android 태블릿 · 휴대폰 | `Pictus.apk` | [최신 버전 받기](https://github.com/iftory/pictus-release/releases/latest/download/Pictus.apk) |
 | Windows 10 · 11 | `Pictus-Setup.exe` | [0.9.3 받기](https://github.com/iftory/pictus-release/releases/download/v0.9.3/Pictus-Setup.exe) |
-| iPad (iPadOS 15 이상) | `Pictus.ipa` | [0.7.0 받기](https://github.com/iftory/pictus-release/releases/download/v0.7.0/Pictus.ipa) (컴퓨터에서 받아 설치) |
+| iPad (iPadOS 15 이상) | `Pictus.ipa` | [0.9.8 받기](https://github.com/iftory/pictus-release/releases/download/v0.9.8/Pictus.ipa) (컴퓨터에서 받아 설치, [방법](#ipad)) |
 
 Windows 설치 파일은 당분간 새로 올리지 않습니다. 지금 Windows 최신 버전은 0.9.3입니다.
 
-iPad 버전은 Mac에서 따로 만들기 때문에 Android보다 늦게 나올 수 있습니다. 지금 iPad 최신 버전은 0.7.0입니다.
+iPad 버전은 Mac에서 따로 만들기 때문에 Android보다 늦게 나올 수 있습니다. 지금 iPad 최신 버전은 0.9.8입니다.
 
 위 링크는 항상 가장 최근 버전을 받습니다. 이전 버전은 [Releases](https://github.com/iftory/pictus-release/releases)에서 고를 수 있습니다.
 
@@ -33,14 +33,26 @@ iPad 버전은 Mac에서 따로 만들기 때문에 Android보다 늦게 나올 
 
 ### iPad
 
-App Store 앱이 아니고 서명되지 않은 파일이라, 컴퓨터에서 설치 도구를 써서 자기 Apple ID로 서명해 설치합니다.
+App Store 앱이 아니고 서명되지 않은 파일이라, iPad에서 바로 받아 설치할 수는 없습니다. 컴퓨터에서 설치 도구로 자기 Apple ID를 써서 서명해 넣습니다. 탈옥은 필요 없습니다.
 
-1. 컴퓨터(Windows · Mac)에 [Sideloadly](https://sideloadly.io)를 설치하고, iPad를 케이블로 연결합니다.
-2. 위의 `Pictus.ipa`를 내려받아 Sideloadly에 끌어다 놓고, Apple ID를 넣은 뒤 **Start**를 누릅니다.
-3. iPad의 **설정 → 일반 → VPN 및 기기 관리**에서 자기 Apple ID를 신뢰합니다. iPadOS 16 이상은 **설정 → 개인정보 보호 및 보안 → 개발자 모드**도 켜야 합니다.
-4. 무료 Apple ID로 설치한 앱은 7일 뒤 열리지 않으니, 그 전에 같은 방법으로 다시 설치하세요. 그림은 남아 있습니다.
+**준비물**: Windows 또는 Mac 컴퓨터, iPad와 컴퓨터를 잇는 케이블, Apple ID (무료 계정이면 됩니다)
 
-- iPad에서 저장한 그림은 **'파일' 앱 → 나의 iPad → Pictus** 폴더에 있습니다.
+1. 컴퓨터에 [Sideloadly](https://sideloadly.io)를 설치합니다. Windows에서는 Sideloadly가 안내하는 대로 Apple 홈페이지에서 받은 iTunes와 iCloud도 설치해야 합니다 (Microsoft Store 버전으로는 되지 않습니다).
+2. 컴퓨터에서 위의 `Pictus.ipa`를 내려받습니다.
+3. iPad를 케이블로 연결하고, iPad에 "이 컴퓨터를 신뢰하겠습니까?"가 나오면 **신뢰**를 누릅니다.
+4. Sideloadly를 열어 `Pictus.ipa`를 창에 끌어다 놓고, **Apple ID** 칸에 자기 Apple ID를 넣은 뒤 **Start**를 누릅니다. 암호와 인증 코드를 물으면 입력합니다.
+5. "Done"이 나오면 iPad 홈 화면에 Pictus가 생깁니다. 처음 열기 전에 iPad에서 두 가지를 해 둡니다.
+   - **설정 → 일반 → VPN 및 기기 관리**에서 자기 Apple ID를 눌러 **신뢰**합니다.
+   - iPadOS 16 이상은 **설정 → 개인정보 보호 및 보안 → 개발자 모드**를 켭니다. iPad가 한 번 다시 시작됩니다.
+6. Pictus를 엽니다.
+
+알아 둘 점:
+
+- 무료 Apple ID로 설치한 앱은 **7일 뒤 열리지 않습니다**. 그 전이든 뒤든 같은 방법(4번)으로 다시 설치하면 되고, 그림과 설정은 남아 있습니다. 앱을 지우고 다시 설치하면 그림도 지워지니, 지우지 말고 그 위에 설치하세요.
+- 무료 Apple ID로는 이렇게 설치한 앱을 한 기기에 3개까지만 둘 수 있습니다.
+- 유료 Apple Developer 계정으로 서명하면 1년 동안 쓸 수 있습니다.
+- iPad에서 저장한 그림은 **'파일' 앱 → 나의 iPad → Pictus** 폴더에 있습니다. 여기서 다른 곳으로 복사하거나 공유할 수 있습니다.
+- iPad에서는 Google Drive 저장을 쓸 수 없습니다.
 
 ## 업데이트
 
